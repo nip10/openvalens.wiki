@@ -1,6 +1,6 @@
 # Security model and reporting
 
-**Applies to:** OpenValens 1.2.1 · Last updated: 2026-10-16
+**Applies to:** OpenValens 1.3.0 · Last updated: 2026-11-29
 
 OpenValens stores personal health data. This page describes what the supported
 install ([Install](https://github.com/nip10/openvalens/wiki/Install)) does to protect it, what it leaves to you, and
@@ -94,8 +94,11 @@ instance [up to date](https://github.com/nip10/openvalens/wiki/Upgrading).
 
 - Backups are encrypted and scheduled; they stay on the same host unless you
   configure the optional off-site copy to an S3-compatible bucket.
-- Images are built from source on your host; there are no signed, published
-  images yet.
+- From 1.3.0, a release tag pulls published images with a signed
+  build-provenance attestation. `setup.sh` checks that each image was built
+  from the checked-out commit but does not verify the attestation; run
+  `gh attestation verify` yourself
+  ([Install](https://github.com/nip10/openvalens/wiki/Install#what-you-get)).
 - Reads of installation-wide settings are not audited yet; the existing access
   audit is per workspace.
 - The server trusts Expo development origins (`exp://`,
