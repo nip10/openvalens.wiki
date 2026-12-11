@@ -46,6 +46,11 @@ Guides for running your own OpenValens server, using the app and connecting AI a
 - [Cursor](https://github.com/nip10/openvalens/wiki/Connect-Cursor)
 - [ChatGPT](https://github.com/nip10/openvalens/wiki/Connect-ChatGPT)
 - [A local model or app](https://github.com/nip10/openvalens/wiki/Connect-a-local-model)
+- [Garmin data in Claude](https://github.com/nip10/openvalens/wiki/Garmin-data-in-Claude)
+- [Amazfit (Zepp) data in ChatGPT](https://github.com/nip10/openvalens/wiki/Amazfit-Zepp-data-in-ChatGPT)
+- [Apple Health data in Claude](https://github.com/nip10/openvalens/wiki/Apple-Health-data-in-Claude)
+- [Health Connect data in Claude](https://github.com/nip10/openvalens/wiki/Health-Connect-data-in-Claude)
+- [Huawei watch data in ChatGPT](https://github.com/nip10/openvalens/wiki/Huawei-watch-data-in-ChatGPT)
 - [MCP server and REST tool API](https://github.com/nip10/openvalens/wiki/MCP-server-and-tool-API)
 
 ## Export guides and templates

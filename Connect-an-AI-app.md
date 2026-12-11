@@ -22,6 +22,16 @@ access.
 | [ChatGPT](https://github.com/nip10/openvalens/wiki/Connect-ChatGPT)                  | Sign in with OpenValens                | Yes                         |
 | [A local model or app](https://github.com/nip10/openvalens/wiki/Connect-a-local-model) | A personal key                         | No                          |
 
+## Guides by device
+
+From your watch or phone to an AI app, step by step:
+
+- [Your Garmin data in Claude, without Garmin's cloud](https://github.com/nip10/openvalens/wiki/Garmin-data-in-Claude)
+- [Amazfit (Zepp) data in ChatGPT](https://github.com/nip10/openvalens/wiki/Amazfit-Zepp-data-in-ChatGPT)
+- [Apple Health data in Claude](https://github.com/nip10/openvalens/wiki/Apple-Health-data-in-Claude)
+- [Health Connect data in Claude on Android](https://github.com/nip10/openvalens/wiki/Health-Connect-data-in-Claude)
+- [Huawei watch data in ChatGPT](https://github.com/nip10/openvalens/wiki/Huawei-watch-data-in-ChatGPT)
+
 ## Before you start
 
 - **Your server address.** It ends in `/api/mcp`, for example
