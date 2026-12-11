@@ -44,6 +44,26 @@
 - [A local model or app](https://github.com/nip10/openvalens/wiki/Connect-a-local-model)
 - [MCP server and REST tool API](https://github.com/nip10/openvalens/wiki/MCP-server-and-tool-API)
 
+### Export guides and templates
+
+- [Export your data from other apps](https://github.com/nip10/openvalens/wiki/Export-your-data)
+- [Garmin](https://github.com/nip10/openvalens/wiki/Export-Garmin-data)
+- [Apple Health](https://github.com/nip10/openvalens/wiki/Export-Apple-Health-data)
+- [Health Connect](https://github.com/nip10/openvalens/wiki/Export-Health-Connect-data)
+- [Oura](https://github.com/nip10/openvalens/wiki/Export-Oura-data)
+- [WHOOP](https://github.com/nip10/openvalens/wiki/Export-WHOOP-data)
+- [Samsung Health](https://github.com/nip10/openvalens/wiki/Export-Samsung-Health-data)
+- [Zepp (Amazfit)](https://github.com/nip10/openvalens/wiki/Export-Zepp-Amazfit-data)
+- [Huawei Health](https://github.com/nip10/openvalens/wiki/Export-Huawei-Health-data)
+- [Fitbit (Google)](https://github.com/nip10/openvalens/wiki/Export-Fitbit-data)
+- [MyFitnessPal](https://github.com/nip10/openvalens/wiki/Export-MyFitnessPal-data)
+- [Cronometer](https://github.com/nip10/openvalens/wiki/Export-Cronometer-data)
+- [Blood test tracker template](https://github.com/nip10/openvalens/wiki/Blood-test-tracker-template)
+- [Doctor visit summary template](https://github.com/nip10/openvalens/wiki/Doctor-visit-summary-template)
+- [Preventive care checklist: US](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-US)
+- [Preventive care checklist: England](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-England)
+- [Preventive care checklist: Portugal](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-Portugal)
+
 ### Reference
 
 - [Environment reference](https://github.com/nip10/openvalens/wiki/Environment-reference)
