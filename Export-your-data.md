@@ -1,11 +1,12 @@
 # Export your health and fitness data
 
-_Last updated: 2026-12-11._
+_Last updated: 2026-12-19._
 
 Every app on this list lets you take a copy of your data. Where the export
 lives, what file you get and how long it takes differ a lot. Each guide below
-gives the current steps, checked against the company's own help pages on
-11 December 2026, and says honestly what OpenValens can and can't bring in.
+gives the current steps, checked against the company's own help pages in
+December 2026 (each guide gives its date), and says honestly what OpenValens
+can and can't bring in.
 
 ## Pick your app
 
@@ -19,7 +20,12 @@ gives the current steps, checked against the company's own help pages on
 | [Samsung Health](https://github.com/nip10/openvalens/wiki/Export-Samsung-Health-data) | Samsung Health app → Settings              | Files in My Files         | Not stated                    |
 | [Zepp (Amazfit)](https://github.com/nip10/openvalens/wiki/Export-Zepp-Amazfit-data)           | Zepp app → Exercising user rights          | GPX, FIT or CSV files     | Not stated                    |
 | [Huawei Health](https://github.com/nip10/openvalens/wiki/Export-Huawei-Health-data)   | HUAWEI ID → Privacy centre                 | A machine-readable copy   | After an identity check       |
-| [Fitbit (Google)](https://github.com/nip10/openvalens/wiki/Export-Fitbit-data)        | Google Takeout, or Fitbit Data Export      | ZIP archive               | Up to a few days              |
+| [Fitbit (Google)](https://github.com/nip10/openvalens/wiki/Export-Fitbit-data)        | Google Takeout, with Google Health         | ZIP archive               | Minutes to a few days         |
+| [Withings](https://github.com/nip10/openvalens/wiki/Export-Withings-data)             | Health Dashboard → Download my data (web)  | CSV files                 | Not stated                    |
+| [Polar](https://github.com/nip10/openvalens/wiki/Export-Polar-data)                   | account.polar.com → Download your data     | A download by email       | Not stated; 2 weeks to save   |
+| [COROS](https://github.com/nip10/openvalens/wiki/Export-COROS-data)                   | Training Hub → Activity List (web)         | FIT or TCX by email       | Not stated                    |
+| [Suunto](https://github.com/nip10/openvalens/wiki/Export-Suunto-data)                 | Suunto app, one workout at a time          | FIT or GPX                | Straight away                 |
+| [Xiaomi Mi Fitness](https://github.com/nip10/openvalens/wiki/Export-Xiaomi-Mi-Fitness-data)  | Xiaomi account → Manage your data (web)    | Not stated                | Not stated                    |
 | [MyFitnessPal](https://github.com/nip10/openvalens/wiki/Export-MyFitnessPal-data)     | Reports → Export (Premium)                 | ZIP of three CSV files    | By email                      |
 | [Cronometer](https://github.com/nip10/openvalens/wiki/Export-Cronometer-data)         | Account → Account Data → Export Data (web) | CSV                       | Not stated                    |
 
@@ -34,9 +40,9 @@ three ways in:
   steps, heart rate, active calories, distance, weight, body fat, sleep and
   workouts. Many watch and ring apps write to those stores, so their data
   arrives this way. Turn it on in the app under **Settings → Health data**.
-- **Straight from the device.** Many Garmin and Amazfit watches, Huawei bands,
-  rings, scales and heart-rate straps sync to the OpenValens app over
-  Bluetooth, without the maker's cloud. See the
+- **Straight from the device.** Many Garmin and Amazfit watches, Huawei and
+  Xiaomi bands, rings, scales and heart-rate straps sync to the OpenValens
+  app over Bluetooth, without the maker's cloud. See the
   [supported devices list](https://openvalens.com/devices).
 - **From the vendor's cloud.** A server can connect Oura, WHOOP, Polar,
   Withings and Google Health accounts when its operator has turned that
