@@ -59,6 +59,9 @@ sync does.
   and evening readings, with how to measure at home.
 - [Body measurement tracker](https://github.com/nip10/openvalens/wiki/Body-measurement-tracker-template):
   weight, waist, hips and more, with how to measure.
+- [Preventive care checklist](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-template): a
+  sheet for your own screening and check-up dates, to fill in from your
+  country's list.
 - Preventive care checklists for the [United States](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-US),
   [England](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-England) and
   [Portugal](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-Portugal).

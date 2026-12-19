@@ -73,6 +73,7 @@ Guides for running your own OpenValens server, using the app and connecting AI a
 - [Food and symptom diary template](https://github.com/nip10/openvalens/wiki/Food-and-symptom-diary-template)
 - [Blood pressure log template](https://github.com/nip10/openvalens/wiki/Blood-pressure-log-template)
 - [Body measurement tracker template](https://github.com/nip10/openvalens/wiki/Body-measurement-tracker-template)
+- [Preventive care checklist template](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-template)
 - [Preventive care checklist: US](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-US)
 - [Preventive care checklist: England](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-England)
 - [Preventive care checklist: Portugal](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-Portugal)
