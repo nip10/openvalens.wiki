@@ -52,6 +52,13 @@ sync does.
   your lab results, with the reference range your lab printed.
 - [Doctor visit summary](https://github.com/nip10/openvalens/wiki/Doctor-visit-summary-template): a printable
   page to fill in before an appointment.
+- [Food diary](https://github.com/nip10/openvalens/wiki/Food-diary-template) and
+  [food and symptom diary](https://github.com/nip10/openvalens/wiki/Food-and-symptom-diary-template): a sheet to
+  print, one day per page, or a spreadsheet.
+- [Blood pressure log](https://github.com/nip10/openvalens/wiki/Blood-pressure-log-template): a week of morning
+  and evening readings, with how to measure at home.
+- [Body measurement tracker](https://github.com/nip10/openvalens/wiki/Body-measurement-tracker-template):
+  weight, waist, hips and more, with how to measure.
 - Preventive care checklists for the [United States](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-US),
   [England](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-England) and
   [Portugal](https://github.com/nip10/openvalens/wiki/Preventive-care-checklist-Portugal).
