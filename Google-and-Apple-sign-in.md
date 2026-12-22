@@ -1,6 +1,6 @@
 # Sign in with Google and Apple
 
-**Applies to:** OpenValens 1.4.0 · Last updated: 2026-10-29
+**Applies to:** OpenValens 1.5.0 · Last updated: 2026-10-29
 
 Besides email-link sign-in (and an optional [OIDC provider](https://github.com/nip10/openvalens/wiki/Single-sign-on-OIDC)), an
 instance can offer **Continue with Google** and **Continue with Apple**
